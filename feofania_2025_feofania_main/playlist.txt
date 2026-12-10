@@ -1,0 +1,3 @@
+autorun=1
+pause=20
+run_1.ghost play=1 offset=0.0
