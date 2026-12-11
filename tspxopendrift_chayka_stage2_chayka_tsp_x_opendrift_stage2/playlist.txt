@@ -1,5 +1,11 @@
 autorun=1
-pause=5
+pause=0
+lx=0.920
+ly=0.500
+lsize=1.00
+tx=0.640
+ty=0.500
+tsize=1.00
 run_1.ghost play=1 offset=0.0
-run_2.ghost play=1 offset=0.0
-run_3.ghost play=1 offset=0.0
+run_2.ghost play=1 offset=9.0
+run_3.ghost play=1 offset=18.0
