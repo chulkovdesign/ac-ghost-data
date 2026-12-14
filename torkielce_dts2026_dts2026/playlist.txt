@@ -7,5 +7,7 @@ tx=0.640
 ty=0.500
 tsize=1.00
 run_1.ghost play=1 offset=0.0
-run_2.ghost play=1 offset=9.0
-run_3.ghost play=1 offset=18.0
+run_4.ghost play=1 offset=8.0
+run_5.ghost play=1 offset=16.0
+run_6.ghost play=1 offset=24.0
+run_7.ghost play=1 offset=32.0
