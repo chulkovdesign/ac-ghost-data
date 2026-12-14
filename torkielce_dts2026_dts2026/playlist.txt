@@ -1,5 +1,5 @@
 autorun=1
-pause=20
+pause=0
 lx=0.920
 ly=0.500
 lsize=1.00
